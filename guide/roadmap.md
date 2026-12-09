@@ -15,6 +15,7 @@ Highlights of each release; [the releases page](https://github.com/lmcjt37/baton
 
 | Version | Highlights |
 |---|---|
+| 2.6.0 | **Machine settings in Settings:** every `~/.baton/config.json` setting in a Machine tab, checked before saving and applied live |
 | 2.5.0 | **Keep the daemon running** setting in Settings, `daemonIdleMs: 0` for CLI-only use |
 | 2.4.1 | **Fixes:** MCP waits return within 100s so agents get results for long runs, MCP results as text, Maestro stopped when it lingers after its report, a hint for silent instrumentation runs |
 | 2.4.0 | **Disk space:** DerivedData deleted with its Stage and trimmed by age and size, old artifacts deleted, Storage in Settings with Free Up Space…, a low-disk warning, `baton storage` |
