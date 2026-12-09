@@ -147,7 +147,7 @@ The first boot of each emulator saves a snapshot, and later boots resume from it
 | `metroPortRange` | `[8082, 8099]` | Ports for each Stage's Metro |
 | `warmSimulatorMs` | 5 minutes | How long devices stay booted after a Concert |
 | `metroIdleMs` | 30 minutes | How long an idle Metro keeps running |
-| `daemonIdleMs` | 1 minute | How long an idle daemon keeps running |
+| `daemonIdleMs` | 1 minute | How long an idle daemon keeps running (0: until stopped) |
 | `infraRetries` | 2 | Automatic retries for infra failures |
 | `bundleCheckTimeoutMs` | 90 seconds | How long the app has to connect to its Metro |
 | `stallMs` | 5 minutes | Stop the test runner when it prints nothing and writes no output for this long, and report an infra error (`0` turns this off). Was `maestroStallMs` before 2.0 |
