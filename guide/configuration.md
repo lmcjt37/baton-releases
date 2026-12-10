@@ -137,14 +137,14 @@ The first boot of each emulator saves a snapshot, and later boots resume from it
 
 ## Machine settings
 
-`~/.baton/config.json`:
+Change these in Baton.app under **Settings… › Machine**, or edit `~/.baton/config.json` by hand. Settings shows each one's default, checks values before saving, writes only the ones that differ from the default, and keeps any other keys in the file. Changes apply right away, also to a running daemon; runs already going keep their devices, ports and timeouts. An invalid value (say `maxSimulators: 99`) falls back to its default, with a warning in Settings and `~/.baton/daemon.log`.
 
 | Setting | Default | |
 |---|---|---|
 | `maxSimulators` | 4 | Simulator budget |
 | `maxEmulators` | 2 | Emulator budget (each takes about 4 GB of RAM) |
 | `androidSdk` | `ANDROID_HOME`, `ANDROID_SDK_ROOT`, then `~/Library/Android/sdk` | Android SDK location (the first that has `platform-tools/adb`) |
-| `metroPortRange` | `[8082, 8099]` | Ports for each Stage's Metro |
+| `metroPortRange` | `[8082, 8099]` | Ports for each Stage's Metro (never including 8081) |
 | `warmSimulatorMs` | 5 minutes | How long devices stay booted after a Concert |
 | `metroIdleMs` | 30 minutes | How long an idle Metro keeps running |
 | `daemonIdleMs` | 1 minute | How long an idle daemon keeps running (0: until stopped) |

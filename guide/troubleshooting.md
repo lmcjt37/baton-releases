@@ -12,7 +12,7 @@ Every Concert keeps its logs in `<project>/.baton/concerts/<id>/`: `build.log`, 
 | `baton.config.ts has no iOS app` | You asked for iOS (`-p ios`, the iOS menu, MCP `platform: 'ios'`) but the config is Android-only: drop the platform, or add `bundleId` and `app` |
 | `Invalid …/baton.config.ts: …` | The message lists each problem, such as a missing `bundleId` or an `app.build` without `command` and `output` |
 | `Baton daemon did not start` | Check `~/.baton/daemon.log` |
-| `Android SDK not found` | Install Android Studio, or set `androidSdk` in `~/.baton/config.json` |
+| `Android SDK not found` | Install Android Studio, or choose the SDK folder in Baton.app's **Settings… › Machine** (`androidSdk` in `~/.baton/config.json`) |
 | `No available iOS simulator runtime matching …` | Install that runtime in Xcode (Settings → Components), or change `simulator.runtime` |
 
 ## Builds
