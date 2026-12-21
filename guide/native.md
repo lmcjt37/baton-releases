@@ -77,6 +77,8 @@ A native build's fingerprint covers the whole project root, since native source 
 
 To also share compiled output between worktrees on Android, turn on Gradle's [build cache](https://docs.gradle.org/current/userguide/build_cache.html): add `org.gradle.caching=true` to `gradle.properties` (the project's, or `~/.gradle/gradle.properties` for every project), or `--build-cache` to `android.app.build.command`. A new worktree then takes compile and dex output from any worktree that built the same code. C++ (CMake) steps, such as a React Native new-architecture app's, aren't cached. Baton leaves this off, since it changes how your builds run.
 
+Concerts that need the same build share it. Cancelling stops the build once no other Concert is waiting for it, and stopping the daemon stops any build in progress, so neither leaves `xcodebuild` or `gradlew` running. Gradle's own background daemon stays up as usual and exits after it has been idle for a while.
+
 ## Maestro and Compose
 
 Maestro finds Compose elements by `Modifier.testTag` only when the tags are exposed as resource ids. Turn that on once, near the root of each screen:
